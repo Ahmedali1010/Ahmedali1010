@@ -61,6 +61,13 @@ AI/ML Researcher and Full-Stack Developer at the intersection of **deep learning
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+**AI-Assisted Engineering**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-Primary-D97757?style=flat-square&logo=claude&logoColor=white)
+![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+
+> **Daily driver:** Claude Code for agentic, repository-scale development (multi-module refactors, test-driven feature delivery, code review). Also experienced with Gemini CLI and OpenAI Codex.
 ---
 
 ## 🔬 Research & Featured Projects
